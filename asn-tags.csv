@@ -1,546 +1,546 @@
 ASN,NAME,type,EXAMPLE IP ADDRESS
-AS396982,Google LLC,anycast,34.111.7.115
-AS13335,"Cloudflare, Inc.",anycast,104.19.67.124
-AS16509,"Amazon.com, Inc.",anycast,23.228.247.186
-AS54113,"Fastly, Inc.",anycast,140.248.167.233
-AS19551,Incapsula Inc,anycast,45.223.197.183
-AS15169,Google LLC,anycast,172.217.202.136
-AS209242,"Cloudflare London, LLC",anycast,203.29.53.157
-AS40509,"Fly.io, Inc.",anycast,66.241.123.140
-AS139341,ACE,anycast,43.169.75.159
-AS15967,Nazwa.pl Sp.z.o.o.,anycast,85.128.144.176
-AS54994,Meteverse Limited.,anycast,142.99.26.198
-AS202492,SILVERHILL GROUP HOLDING LTD,anycast,178.253.5.177
-AS207266,Identity Digital Limited,anycast,161.232.19.17
-AS8075,Microsoft Corporation,anycast,150.171.31.129
-AS398787,"GoDaddy.com, LLC",anycast,160.153.168.114
-AS394089,Google LLC,anycast,144.125.102.128
-AS33905,Akamai International B.V.,anycast,23.206.57.250
-AS12008,"Vercara, LLC",anycast,165.156.21.242
-AS8068,Microsoft Corporation,anycast,13.107.21.62
-AS21342,Akamai International B.V.,anycast,173.223.98.110
-AS48851,Radware Ltd,anycast,66.22.43.132
-AS63005,"Nexusguard, Inc",anycast,207.192.135.232
-AS45474,Nexusguard Pte. Ltd.,anycast,27.126.248.83
-AS43519,Nominet UK,anycast,213.248.223.135
-AS25773,RADWARE INC.,anycast,144.249.136.69
-AS4134,CHINANET BACKBONE,bittorrent,116.10.158.70
-AS4837,CHINA UNICOM China169 Backbone,bittorrent,175.43.113.107
-AS12389,PJSC Rostelecom,bittorrent,178.46.71.236
-AS9808,"China Mobile Communications Group Co., Ltd.",bittorrent,117.182.164.23
-AS8452,TE-AS,bittorrent,156.210.162.135
-AS36947,Telecom Algeria,bittorrent,105.106.203.178
-AS4766,Korea Telecom,bittorrent,59.11.42.72
-AS45609,Bharti Airtel Ltd. AS for GPRS Service,bittorrent,223.184.234.241
-AS55836,Reliance Jio Infocomm Limited,bittorrent,157.48.96.164
-AS3462,Data Communication Business Group,bittorrent,1.173.125.245
-AS36903,Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,bittorrent,196.81.34.136
-AS56046,China Mobile communications corporation,bittorrent,223.66.42.10
-AS8151,Uninet S.A. de C.V.,bittorrent,187.139.233.102
-AS9121,Turk Telekomunikasyon Anonim Sirketi,bittorrent,78.166.113.169
-AS4812,China Telecom (Group),bittorrent,218.79.41.35
-AS1267,WIND TRE S.P.A.,bittorrent,151.82.148.145
-AS4808,China Unicom Beijing Province Network,bittorrent,210.12.236.91
-AS26599,TELEFÔNICA BRASIL S.A,bittorrent,179.90.12.163
-AS7922,"Comcast Cable Communications, LLC",bittorrent,73.166.198.10
-AS56041,China Mobile communications corporation,bittorrent,39.187.250.235
-AS24445,"Henan Mobile Communications Co.,Ltd",bittorrent,39.162.248.6
-AS17557,Pakistan Telecommunication Company Limited,bittorrent,182.183.66.172
-AS3352,TELEFONICA DE ESPANA S.A.U.,bittorrent,80.31.88.235
-AS7713,PT Telekomunikasi Indonesia,bittorrent,36.85.53.11
-AS25019,Saudi Telecom Company JSC,bittorrent,95.219.238.43
-AS16509,"Amazon.com, Inc.",cdn,3.165.14.0
-AS396982,Google LLC,cdn,34.54.149.0
-AS13335,"Cloudflare, Inc.",cdn,104.17.135.0
-AS54113,"Fastly, Inc.",cdn,146.75.87.0
-AS16625,"Akamai Technologies, Inc.",cdn,23.54.34.0
-AS19551,Incapsula Inc,cdn,45.60.163.0
-AS139341,ACE,cdn,43.169.119.0
-AS15169,Google LLC,cdn,192.178.192.0
-AS54994,Meteverse Limited.,cdn,153.43.23.0
-AS8075,Microsoft Corporation,cdn,52.97.230.0
-AS4837,CHINA UNICOM China169 Backbone,cdn,123.6.122.0
-AS24429,"Zhejiang Taobao Network Co.,Ltd",cdn,155.102.164.0
-AS209242,"Cloudflare London, LLC",cdn,203.28.8.0
-AS40509,"Fly.io, Inc.",cdn,137.66.0.0
-AS14618,"Amazon.com, Inc.",cdn,34.235.34.0
-AS15967,Nazwa.pl Sp.z.o.o.,cdn,85.128.210.0
-AS60068,Datacamp Limited,cdn,89.222.117.0
-AS4134,CHINANET BACKBONE,cdn,202.91.242.0
-AS21859,Zenlayer Inc,cdn,156.59.66.0
-AS31898,Oracle Corporation,cdn,147.154.235.0
-AS16276,OVH SAS,cdn,149.56.240.0
-AS202492,SILVERHILL GROUP HOLDING LTD,cdn,83.147.196.0
-AS9808,"China Mobile Communications Group Co., Ltd.",cdn,111.32.211.0
-AS47583,Hostinger Operations UAB,cdn,92.113.23.0
-AS24940,Hetzner Online GmbH,cdn,49.12.169.0
-AS16509,"Amazon.com, Inc.",cloud,52.93.229.132
-AS8075,Microsoft Corporation,cloud,52.96.170.0
-AS14618,"Amazon.com, Inc.",cloud,54.198.0.0
-AS396982,Google LLC,cloud,136.83.64.0
-AS37963,"Hangzhou Alibaba Advertising Co.,Ltd.",cloud,115.28.128.0
-AS45102,"Alibaba (US) Technology Co., Ltd.",cloud,139.95.144.0
-AS31898,Oracle Corporation,cloud,132.226.24.0
-AS14061,"DigitalOcean, LLC",cloud,104.131.192.0
-AS8987,Amazon Technologies Inc.,cloud,16.66.0.0
-AS63949,Akamai Connected Cloud,cloud,172.236.153.0
-AS20473,"The Constant Company, LLC",cloud,64.177.40.0
-AS8070,Microsoft Corporation,cloud,52.126.195.0
-AS58593,"Shanghai Blue Cloud Technology Co.,Ltd",cloud,42.159.170.0
-AS43515,Google Ireland Limited,cloud,34.4.200.0
-AS55960,Beijing Guanghuan Xinwang Digital,cloud,71.132.0.0
-AS15169,Google LLC,cloud,34.2.48.0
-AS135629,Ningxia West Cloud Data Technology Co.Ltd.,cloud,161.189.0.0
-AS19527,Google LLC,cloud,34.1.208.0
-AS214101,Amazon Data Services European Sovereign Cloud GmbH,cloud,51.74.17.0
-AS8069,Microsoft Corporation,cloud,20.153.228.0
-AS200350,Yandex.Cloud LLC,cloud,37.230.172.0
-AS24429,"Zhejiang Taobao Network Co.,Ltd",cloud,163.181.252.0
-AS6167,Verizon Business,cloud,161.188.48.0
-AS20940,Akamai International B.V.,cloud,172.235.126.0
-AS23724,"IDC, China Telecommunications Corporation",cloud,54.222.112.0
-AS14618,"Amazon.com, Inc.",crawler,3.236.112.155
-AS16509,"Amazon.com, Inc.",crawler,216.157.42.74
-AS714,Apple Inc.,crawler,17.166.154.179
-AS16276,OVH SAS,crawler,15.235.27.186
-AS8075,Microsoft Corporation,crawler,20.49.14.70
-AS396982,Google LLC,crawler,35.205.11.131
-AS13335,"Cloudflare, Inc.",crawler,172.71.124.157
-AS24940,Hetzner Online GmbH,crawler,23.88.124.168
-AS32934,"Meta Platforms, Inc.",crawler,69.63.184.20
-AS7552,Viettel Group,crawler,117.1.133.71
-AS15169,Google LLC,crawler,66.249.79.8
-AS13238,YANDEX LLC,crawler,87.250.224.119
-AS4134,CHINANET BACKBONE,crawler,115.213.253.82
-AS218653,BABBAR SAS,crawler,188.241.38.132
-AS577,Bell Canada,crawler,70.31.85.42
-AS9299,Philippine Long Distance Telephone Company,crawler,112.210.155.150
-AS14061,"DigitalOcean, LLC",crawler,157.245.45.169
-AS18403,FPT Telecom Company,crawler,42.113.76.118
-AS45899,VNPT Corp,crawler,14.226.5.81
-AS3462,Data Communication Business Group,crawler,1.165.33.119
-AS51747,Internet Vikings International AB,crawler,5.133.214.6
-AS140577,Ahrefs Pte Ltd,crawler,168.100.149.86
-AS7922,"Comcast Cable Communications, LLC",crawler,73.206.202.156
-AS36352,HostPapa,crawler,162.244.13.130
-AS5089,Virgin Media Limited,crawler,82.10.62.65
-AS16509,"Amazon.com, Inc.",geodns,205.251.194.166
-AS45102,"Alibaba (US) Technology Co., Ltd.",geodns,170.33.32.209
-AS13335,"Cloudflare, Inc.",geodns,172.64.53.67
-AS54994,Meteverse Limited.,geodns,138.113.24.63
+AS396982,Google LLC,anycast,136.69.45.105
+AS13335,"Cloudflare, Inc.",anycast,172.65.1.217
+AS16509,"Amazon.com, Inc.",anycast,52.223.26.149
+AS54113,"Fastly, Inc.",anycast,151.101.229.241
+AS19551,Incapsula Inc,anycast,107.154.193.149
+AS15169,Google LLC,anycast,207.223.164.0
+AS209242,"Cloudflare London, LLC",anycast,209.46.30.120
+AS40509,"Fly.io, Inc.",anycast,188.93.150.243
+AS139341,ACE,anycast,43.169.99.240
+AS15967,Nazwa.pl Sp.z.o.o.,anycast,77.55.91.250
+AS54994,Meteverse Limited.,anycast,142.99.25.40
+AS202492,SILVERHILL GROUP HOLDING LTD,anycast,178.253.2.255
+AS207266,Identity Digital Limited,anycast,65.22.23.50
+AS8075,Microsoft Corporation,anycast,52.123.128.197
+AS398787,"GoDaddy.com, LLC",anycast,50.62.91.143
+AS394089,Google LLC,anycast,134.231.248.203
+AS12008,"Vercara, LLC",anycast,165.156.17.223
+AS33905,Akamai International B.V.,anycast,23.40.244.68
+AS8068,Microsoft Corporation,anycast,13.107.18.233
+AS21342,Akamai International B.V.,anycast,23.48.160.232
+AS48851,Radware Ltd,anycast,66.22.95.66
+AS63005,"Nexusguard, Inc",anycast,207.192.144.214
+AS45474,Nexusguard Pte. Ltd.,anycast,113.21.204.190
+AS43519,Nominet UK,anycast,43.230.50.106
+AS400519,Developed Methods LLC,anycast,69.9.181.188
+AS4134,CHINANET BACKBONE,bittorrent,121.57.131.2
+AS4837,CHINA UNICOM China169 Backbone,bittorrent,116.163.61.176
+AS12389,PJSC Rostelecom,bittorrent,5.143.42.240
+AS9808,"China Mobile Communications Group Co., Ltd.",bittorrent,117.183.50.104
+AS8452,TE-AS,bittorrent,156.221.115.236
+AS36947,Telecom Algeria,bittorrent,154.240.79.165
+AS4766,Korea Telecom,bittorrent,222.117.7.101
+AS45609,Bharti Airtel Ltd. AS for GPRS Service,bittorrent,223.187.124.137
+AS55836,Reliance Jio Infocomm Limited,bittorrent,49.36.81.211
+AS3462,Data Communication Business Group,bittorrent,111.246.119.252
+AS36903,Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,bittorrent,105.155.186.113
+AS56046,China Mobile communications corporation,bittorrent,183.206.161.123
+AS8151,Uninet S.A. de C.V.,bittorrent,187.232.123.92
+AS9121,Turk Telekomunikasyon Anonim Sirketi,bittorrent,78.179.96.82
+AS4812,China Telecom (Group),bittorrent,222.64.12.39
+AS1267,WIND TRE S.P.A.,bittorrent,151.57.35.115
+AS4808,China Unicom Beijing Province Network,bittorrent,123.120.205.9
+AS26599,TELEFÔNICA BRASIL S.A,bittorrent,177.215.138.186
+AS7922,"Comcast Cable Communications, LLC",bittorrent,50.172.149.18
+AS56041,China Mobile communications corporation,bittorrent,39.188.58.233
+AS17557,Pakistan Telecommunication Company Limited,bittorrent,39.46.229.181
+AS24445,"Henan Mobile Communications Co.,Ltd",bittorrent,120.214.147.30
+AS3352,TELEFONICA DE ESPANA S.A.U.,bittorrent,83.32.97.211
+AS25019,Saudi Telecom Company JSC,bittorrent,176.44.60.202
+AS7713,PT Telekomunikasi Indonesia,bittorrent,110.137.79.86
+AS16509,"Amazon.com, Inc.",cdn,52.217.134.0
+AS396982,Google LLC,cdn,136.69.40.0
+AS13335,"Cloudflare, Inc.",cdn,104.25.38.0
+AS16625,"Akamai Technologies, Inc.",cdn,23.51.196.0
+AS19551,Incapsula Inc,cdn,192.230.96.0
+AS54113,"Fastly, Inc.",cdn,151.101.67.0
+AS139341,ACE,cdn,43.175.32.0
+AS15169,Google LLC,cdn,172.253.62.0
+AS54994,Meteverse Limited.,cdn,61.110.250.0
+AS8075,Microsoft Corporation,cdn,52.97.163.0
+AS209242,"Cloudflare London, LLC",cdn,147.185.161.0
+AS40509,"Fly.io, Inc.",cdn,37.16.14.0
+AS24429,"Zhejiang Taobao Network Co.,Ltd",cdn,43.109.103.0
+AS14618,"Amazon.com, Inc.",cdn,54.84.240.0
+AS15967,Nazwa.pl Sp.z.o.o.,cdn,77.55.172.0
+AS4837,CHINA UNICOM China169 Backbone,cdn,101.72.199.0
+AS60068,Datacamp Limited,cdn,185.76.9.0
+AS21859,Zenlayer Inc,cdn,101.33.15.0
+AS4134,CHINANET BACKBONE,cdn,120.41.40.0
+AS202492,SILVERHILL GROUP HOLDING LTD,cdn,91.186.205.0
+AS16276,OVH SAS,cdn,152.228.221.0
+AS47583,Hostinger Operations UAB,cdn,91.108.99.0
+AS9808,"China Mobile Communications Group Co., Ltd.",cdn,111.48.71.0
+AS24940,Hetzner Online GmbH,cdn,159.69.57.0
+AS394089,Google LLC,cdn,169.224.142.0
+AS16509,"Amazon.com, Inc.",cloud,52.119.210.0
+AS8075,Microsoft Corporation,cloud,57.150.152.0
+AS14618,"Amazon.com, Inc.",cloud,216.182.238.0
+AS396982,Google LLC,cloud,34.184.66.0
+AS37963,"Hangzhou Alibaba Advertising Co.,Ltd.",cloud,114.215.128.0
+AS45102,"Alibaba (US) Technology Co., Ltd.",cloud,47.79.80.0
+AS31898,Oracle Corporation,cloud,132.145.0.128
+AS14061,"DigitalOcean, LLC",cloud,192.241.166.0
+AS8987,Amazon Technologies Inc.,cloud,56.136.0.0
+AS63949,Akamai Connected Cloud,cloud,74.207.246.0
+AS20473,"The Constant Company, LLC",cloud,108.61.122.0
+AS8070,Microsoft Corporation,cloud,62.10.139.0
+AS58593,"Shanghai Blue Cloud Technology Co.,Ltd",cloud,42.159.212.0
+AS15169,Google LLC,cloud,34.4.48.0
+AS55960,Beijing Guanghuan Xinwang Digital,cloud,54.223.0.0
+AS43515,Google Ireland Limited,cloud,34.4.16.0
+AS135629,Ningxia West Cloud Data Technology Co.Ltd.,cloud,69.235.128.0
+AS19527,Google LLC,cloud,35.216.0.0
+AS214101,Amazon Data Services European Sovereign Cloud GmbH,cloud,51.72.0.0
+AS8069,Microsoft Corporation,cloud,20.157.213.0
+AS200350,Yandex.Cloud LLC,cloud,62.84.112.0
+AS24429,"Zhejiang Taobao Network Co.,Ltd",cloud,163.181.46.0
+AS6167,Verizon Business,cloud,161.188.32.0
+AS20940,Akamai International B.V.,cloud,104.105.233.0
+AS23724,"IDC, China Telecommunications Corporation",cloud,54.222.65.0
+AS14618,"Amazon.com, Inc.",crawler,68.67.112.133
+AS16509,"Amazon.com, Inc.",crawler,18.179.25.40
+AS714,Apple Inc.,crawler,17.166.23.194
+AS16276,OVH SAS,crawler,176.31.139.0
+AS8075,Microsoft Corporation,crawler,85.211.196.173
+AS396982,Google LLC,crawler,34.96.62.114
+AS13335,"Cloudflare, Inc.",crawler,172.70.207.167
+AS24940,Hetzner Online GmbH,crawler,144.76.19.28
+AS32934,"Meta Platforms, Inc.",crawler,69.63.189.38
+AS7552,Viettel Group,crawler,171.234.131.234
+AS15169,Google LLC,crawler,66.249.70.161
+AS13238,YANDEX LLC,crawler,87.250.224.96
+AS14061,"DigitalOcean, LLC",crawler,142.93.130.187
+AS218653,BABBAR SAS,crawler,188.241.38.46
+AS577,Bell Canada,crawler,74.15.123.214
+AS36352,HostPapa,crawler,192.236.204.173
+AS18779,EGIHosting,crawler,217.207.25.130
+AS18403,FPT Telecom Company,crawler,42.113.9.17
+AS45899,VNPT Corp,crawler,103.131.71.165
+AS140577,Ahrefs Pte Ltd,crawler,168.100.149.233
+AS9299,Philippine Long Distance Telephone Company,crawler,49.149.23.154
+AS3462,Data Communication Business Group,crawler,61.223.72.151
+AS36040,Google LLC,crawler,136.22.141.10
+AS24138,China TieTong Telecommunications Corporation,crawler,122.14.224.11
+AS4760,HKT Limited,crawler,58.152.46.231
+AS16509,"Amazon.com, Inc.",geodns,205.251.195.168
+AS45102,"Alibaba (US) Technology Co., Ltd.",geodns,170.33.32.208
+AS13335,"Cloudflare, Inc.",geodns,162.159.24.201
+AS54994,Meteverse Limited.,geodns,157.185.165.2
 AS62597,IBM,geodns,163.114.216.17
-AS136907,HUAWEI CLOUDS,geodns,159.138.17.112
-AS16552,Tiggee LLC,geodns,96.45.80.1
-AS134963,Alibaba Cloud (Singapore) Private Limited,geodns,8.212.93.1
-AS397849,ZOHO,geodns,169.148.152.99
+AS16552,Tiggee LLC,geodns,43.247.171.1
+AS136907,HUAWEI CLOUDS,geodns,159.138.112.111
 AS15169,Google LLC,geodns,216.239.38.10
-AS12008,"Vercara, LLC",geodns,156.154.132.100
-AS32934,"Meta Platforms, Inc.",geodns,129.134.30.12
-AS29522,Cyber_Folks S.A.,geodns,94.152.254.111
+AS12008,"Vercara, LLC",geodns,156.154.133.100
+AS32934,"Meta Platforms, Inc.",geodns,129.134.31.12
+AS134963,Alibaba Cloud (Singapore) Private Limited,geodns,8.212.93.8
+AS397849,ZOHO,geodns,136.143.173.99
 AS199524,G-Core Labs S.A.,geodns,92.223.100.101
 AS14907,Wikimedia Foundation Inc.,geodns,198.35.27.27
-AS200325,"BUNNYWAY, informacijske storitve d.o.o.",geodns,91.200.176.1
-AS60781,LeaseWeb Netherlands B.V.,geodns,83.149.86.106
-AS398367,Lite Speed Technologies Inc.,geodns,64.66.240.1
+AS29522,Cyber_Folks S.A.,geodns,94.152.254.111
+AS398367,Lite Speed Technologies Inc.,geodns,64.66.241.1
 AS201589,"""EDGEAM"" LLC",geodns,5.101.39.39
-AS31133,PJSC MegaFon,geodns,178.176.128.53
-AS12876,Scaleway SAS,geodns,51.159.154.154
+AS12876,Scaleway SAS,geodns,51.158.74.245
+AS60781,LeaseWeb Netherlands B.V.,geodns,85.17.2.235
 AS396982,Google LLC,geodns,35.196.50.58
-AS20473,"The Constant Company, LLC",geodns,149.28.47.113
-AS210756,EdgeCenter LLC,geodns,5.188.176.176
 AS57325,123Telcom BV trading as Partell,geodns,86.58.201.19
-AS16509,"Amazon.com, Inc.",hosting,199.4.211.52
-AS8075,Microsoft Corporation,hosting,135.224.0.0
-AS14618,"Amazon.com, Inc.",hosting,52.205.63.128
-AS396982,Google LLC,hosting,144.125.230.168
-AS37963,"Hangzhou Alibaba Advertising Co.,Ltd.",hosting,140.205.31.224
-AS20940,Akamai International B.V.,hosting,2.21.128.0
-AS45102,"Alibaba (US) Technology Co., Ltd.",hosting,47.90.0.0
-AS45090,Shenzhen Tencent Computer Systems Company Limited,hosting,42.192.8.208
-AS31898,Oracle Corporation,hosting,140.83.62.177
-AS16276,OVH SAS,hosting,5.196.34.32
-AS16625,"Akamai Technologies, Inc.",hosting,23.210.64.0
-AS36351,IBM Cloud,hosting,163.74.91.2
-AS24940,Hetzner Online GmbH,hosting,37.27.64.0
-AS14061,"DigitalOcean, LLC",hosting,82.196.0.0
-AS132203,"Tencent Building, Kejizhongyi Avenue",hosting,43.157.135.202
-AS23724,"IDC, China Telecommunications Corporation",hosting,123.59.53.16
-AS559,SWITCH,hosting,192.135.151.200
-AS8987,Amazon Technologies Inc.,hosting,52.61.200.0
-AS43515,Google Ireland Limited,hosting,35.219.128.0
-AS20473,"The Constant Company, LLC",hosting,188.211.252.0
-AS7385,"Allstream Business US, LLC",hosting,64.62.37.226
-AS55990,Huawei Cloud Service data center,hosting,60.204.207.122
-AS17561,LARUS Limited,hosting,45.199.184.0
-AS9009,M247 Europe SRL,hosting,172.111.162.236
-AS47583,Hostinger Operations UAB,hosting,46.202.147.0
-AS3320,Deutsche Telekom AG,hotspot,79.196.98.138
-AS26599,TELEFÔNICA BRASIL S.A,hotspot,179.94.1.252
-AS8151,Uninet S.A. de C.V.,hotspot,189.250.100.208
-AS28573,Claro NXT Telecomunicacoes Ltda,hotspot,186.204.61.161
-AS18881,TELEFÔNICA BRASIL S.A,hotspot,200.175.231.238
-AS27699,TELEFÔNICA BRASIL S.A,hotspot,177.188.128.101
-AS7922,"Comcast Cable Communications, LLC",hotspot,73.232.224.5
-AS7303,Telecom Argentina S.A.,hotspot,181.1.215.30
-AS5607,Sky UK Limited,hotspot,2.122.132.53
-AS2856,British Telecommunications Limited,hotspot,109.144.144.45
-AS3352,TELEFONICA DE ESPANA S.A.U.,hotspot,88.30.84.126
-AS8452,TE-AS,hotspot,41.46.19.170
-AS5384,Emirates Internet,hotspot,31.215.185.241
-AS9829,National Internet Backbone,hotspot,117.222.17.12
-AS13489,UNE EPM TELECOMUNICACIONES S.A.,hotspot,190.250.188.127
-AS45899,VNPT Corp,hotspot,113.179.39.4
-AS7713,PT Telekomunikasi Indonesia,hotspot,61.5.102.125
-AS4788,TM TECHNOLOGY SERVICES SDN. BHD.,hotspot,60.50.17.236
-AS3303,Swisscom (Switzerland) Ltd,hotspot,194.9.44.30
-AS12479,Orange Espagne SA,hotspot,90.164.153.122
-AS3209,Vodafone GmbH,hotspot,77.20.46.180
-AS3269,Telecom Italia S.p.A.,hotspot,79.56.83.251
-AS3462,Data Communication Business Group,hotspot,111.242.47.18
-AS577,Bell Canada,hotspot,184.145.250.58
-AS9299,Philippine Long Distance Telephone Company,hotspot,119.93.89.44
+AS9123,"JSC ""TIMEWEB""",geodns,92.255.76.133
+AS200325,"BUNNYWAY, informacijske storitve d.o.o.",geodns,91.200.176.1
+AS31133,PJSC MegaFon,geodns,178.176.128.153
+AS20473,"The Constant Company, LLC",geodns,149.28.47.113
+AS16509,"Amazon.com, Inc.",hosting,206.214.96.0
+AS8075,Microsoft Corporation,hosting,194.33.109.0
+AS14618,"Amazon.com, Inc.",hosting,35.168.128.0
+AS396982,Google LLC,hosting,75.125.27.168
+AS37963,"Hangzhou Alibaba Advertising Co.,Ltd.",hosting,112.124.0.0
+AS20940,Akamai International B.V.,hosting,23.50.8.0
+AS31898,Oracle Corporation,hosting,130.162.59.36
+AS45102,"Alibaba (US) Technology Co., Ltd.",hosting,47.250.0.0
+AS45090,Shenzhen Tencent Computer Systems Company Limited,hosting,132.232.141.56
+AS16276,OVH SAS,hosting,147.135.156.224
+AS16625,"Akamai Technologies, Inc.",hosting,23.215.128.0
+AS24940,Hetzner Online GmbH,hosting,95.217.64.0
+AS36351,IBM Cloud,hosting,163.75.94.0
+AS14061,"DigitalOcean, LLC",hosting,104.131.0.0
+AS132203,"Tencent Building, Kejizhongyi Avenue",hosting,43.154.4.123
+AS23724,"IDC, China Telecommunications Corporation",hosting,211.157.182.0
+AS20473,"The Constant Company, LLC",hosting,155.138.176.0
+AS8987,Amazon Technologies Inc.,hosting,31.220.252.0
+AS43515,Google Ireland Limited,hosting,104.237.160.0
+AS7385,"Allstream Business US, LLC",hosting,207.173.8.14
+AS9009,M247 Europe SRL,hosting,172.94.52.16
+AS55990,Huawei Cloud Service data center,hosting,113.44.35.80
+AS47583,Hostinger Operations UAB,hosting,191.101.71.4
+AS13335,"Cloudflare, Inc.",hosting,178.94.178.0
+AS63949,Akamai Connected Cloud,hosting,194.233.160.0
+AS3320,Deutsche Telekom AG,hotspot,79.237.10.197
+AS26599,TELEFÔNICA BRASIL S.A,hotspot,187.90.246.201
+AS8151,Uninet S.A. de C.V.,hotspot,187.207.110.142
+AS28573,Claro NXT Telecomunicacoes Ltda,hotspot,181.216.130.8
+AS18881,TELEFÔNICA BRASIL S.A,hotspot,177.99.113.162
+AS7922,"Comcast Cable Communications, LLC",hotspot,173.163.87.17
+AS27699,TELEFÔNICA BRASIL S.A,hotspot,189.78.217.107
+AS7303,Telecom Argentina S.A.,hotspot,181.229.50.177
+AS5607,Sky UK Limited,hotspot,2.125.59.167
+AS2856,British Telecommunications Limited,hotspot,81.156.121.84
+AS3352,TELEFONICA DE ESPANA S.A.U.,hotspot,79.158.215.3
+AS5384,Emirates Internet,hotspot,2.49.55.242
+AS8452,TE-AS,hotspot,41.44.109.227
+AS9829,National Internet Backbone,hotspot,61.3.46.102
+AS13489,UNE EPM TELECOMUNICACIONES S.A.,hotspot,190.250.27.199
+AS45899,VNPT Corp,hotspot,113.181.218.255
+AS7713,PT Telekomunikasi Indonesia,hotspot,36.68.31.138
+AS4788,TM TECHNOLOGY SERVICES SDN. BHD.,hotspot,118.101.100.139
+AS3303,Swisscom (Switzerland) Ltd,hotspot,83.79.128.94
+AS3209,Vodafone GmbH,hotspot,78.94.44.186
+AS12479,Orange Espagne SA,hotspot,90.160.44.70
+AS3462,Data Communication Business Group,hotspot,1.171.151.52
+AS3269,Telecom Italia S.p.A.,hotspot,79.59.155.48
+AS577,Bell Canada,hotspot,184.145.177.51
+AS3243,MEO - SERVICOS DE COMUNICACOES E MULTIMEDIA S.A.,hotspot,85.245.102.85
 AS9264,Academia Sinica,ix,103.130.252.0
 AS9808,"China Mobile Communications Group Co., Ltd.",ix,202.46.224.0
-AS21003,General Post and Telecommunication Company (GPTC),ix,154.73.28.0
 AS44530,HOPUS SAS,ix,37.77.32.0
-AS7713,PT Telekomunikasi Indonesia,ix,206.126.110.0
-AS62,CyrusOne LLC,ix,198.32.42.0
+AS21003,General Post and Telecommunication Company (GPTC),ix,102.68.128.0
+AS7713,PT Telekomunikasi Indonesia,ix,36.91.198.0
+AS62,CyrusOne LLC,ix,198.32.166.0
 AS135477,PT. Java Digital Nusantara,ix,103.241.178.0
-AS39941,Pacific Wave,ix,207.231.241.0
-AS174,"Cogent Communications, LLC",ix,38.56.117.0
-AS52468,UFINET PANAMA S.A.,ix,45.68.92.0
-AS263212,NETWORK ACCESS POINT DEL CARIBE - DR,ix,191.97.88.0
-AS43268,Science Network Solution LLC,ix,185.239.152.0
+AS39941,Pacific Wave,ix,207.231.243.0
+AS52468,UFINET PANAMA S.A.,ix,198.32.242.0
+AS174,"Cogent Communications, LLC",ix,38.150.101.0
+AS7629,EPLDT,ix,125.5.128.0
 AS62047,Stowarzyszenie e-Poludnie,ix,178.216.40.0
 AS197961,Stowarzyszenie e-Poludnie,ix,89.46.144.0
-AS7629,EPLDT,ix,202.57.111.0
+AS43268,Science Network Solution LLC,ix,185.239.152.0
+AS263212,NETWORK ACCESS POINT DEL CARIBE - DR,ix,191.97.88.0
 AS13194,Bite IP Network,ix,185.0.48.0
-AS4750,CS LOXINFO PUBLIC COMPANY LIMITED,ix,27.254.18.0
-AS17612,Rinnai Korea,ix,106.48.38.0
-AS10217,PT. NTT Indonesia,ix,119.11.192.0
-AS224,Sikt - Kunnskapssektorens Tjenesteleverandor,ix,193.156.125.0
-AS32217,GPIEX INC,ix,23.156.192.0
-AS141212,MyNet Broadband (Pvt.) Ltd,ix,160.191.228.0
-AS29076,Citytelecom LLC,ix,31.28.16.0
-AS24095,ePLDT - Vitro Internet Data Center,ix,202.57.113.0
-AS271945,AZTECA TELECOM S.R.L.,ix,190.110.32.0
-AS31898,Oracle Corporation,mailserver,162.144.177.214
-AS16276,OVH SAS,mailserver,51.81.6.44
-AS12824,home.pl sp. z o.o.,mailserver,79.96.221.193
-AS2514,"NTT PC Communications, Inc.",mailserver,143.125.238.110
-AS46606,Unified Layer,mailserver,67.20.125.150
-AS15967,Nazwa.pl Sp.z.o.o.,mailserver,85.128.216.149
-AS398101,"GoDaddy.com, LLC",mailserver,198.12.212.190
-AS4713,"NTT DOCOMO BUSINESS,Inc.",mailserver,210.164.6.100
-AS51167,Contabo GmbH,mailserver,85.208.51.94
-AS4694,IDC Frontier Inc.,mailserver,164.46.125.222
-AS8560,IONOS SE,mailserver,85.215.47.56
-AS63949,Akamai Connected Cloud,mailserver,69.164.204.43
-AS3320,Deutsche Telekom AG,mailserver,80.153.83.6
-AS16509,"Amazon.com, Inc.",mailserver,3.135.137.9
-AS3462,Data Communication Business Group,mailserver,60.249.85.243
-AS14061,"DigitalOcean, LLC",mailserver,146.185.153.64
-AS32244,"Liquid Web, L.L.C",mailserver,69.16.233.88
-AS7684,SAKURA Internet Inc.,mailserver,153.120.114.157
-AS9371,SAKURA Internet Inc.,mailserver,49.212.237.37
-AS131965,XServer Cloud Inc.,mailserver,202.233.67.143
-AS22611,"InMotion Hosting, Inc.",mailserver,192.249.115.76
-AS54641,"InMotion Hosting, Inc.",mailserver,23.235.203.227
-AS22612,"Namecheap, Inc.",mailserver,162.0.217.28
-AS197540,netcup GmbH,mailserver,185.207.106.173
-AS6724,Strato GmbH,mailserver,85.214.243.120
-AS4713,"NTT DOCOMO BUSINESS,Inc.",mobile,118.7.172.0
-AS7018,"AT&T Enterprises, LLC",mobile,12.4.51.0
-AS6167,Verizon Business,mobile,97.240.64.0
-AS22394,Verizon Business,mobile,97.43.132.0
-AS2516,KDDI CORPORATION,mobile,124.211.70.0
-AS3215,Orange S.A.,mobile,90.127.110.0
-AS36992,ETISALAT MISR,mobile,197.197.0.0
-AS6713,Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,mobile,197.128.32.0
-AS26611,COMUNICACIÓN CELULAR S.A. COMCEL S.A.,mobile,191.157.168.0
-AS37069,The Egyptian Company for Mobile Services (Mobinil),mobile,197.150.48.0
-AS26615,TIM S/A,mobile,191.227.180.0
-AS20057,"AT&T Enterprises, LLC",mobile,198.228.229.0
-AS17676,SoftBank Corp.,mobile,126.204.116.0
-AS45609,Bharti Airtel Ltd. AS for GPRS Service,mobile,223.188.246.0
-AS15557,Societe Francaise Du Radiotelephone - SFR SA,mobile,78.119.55.0
-AS4134,CHINANET BACKBONE,mobile,42.102.189.0
-AS5410,Bouygues Telecom SA,mobile,176.129.34.0
-AS1221,Telstra Limited,mobile,1.159.247.0
-AS197207,Mobile Communication Company of Iran PLC,mobile,46.51.109.0
-AS2856,British Telecommunications Limited,mobile,95.148.205.0
-AS55836,Reliance Jio Infocomm Limited,mobile,47.8.8.0
-AS30722,Fastweb SpA,mobile,93.71.185.0
-AS12322,Free SAS,mobile,91.171.60.0
-AS35819,"Etihad Etisalat, a joint stock company",mobile,5.111.215.0
-AS36935,Vodafone Data,mobile,196.153.81.0
-AS16276,OVH SAS,nameserver,162.19.169.16
-AS31898,Oracle Corporation,nameserver,162.214.50.203
-AS8560,IONOS SE,nameserver,82.223.97.37
-AS16509,"Amazon.com, Inc.",nameserver,52.46.181.201
-AS51167,Contabo GmbH,nameserver,167.86.94.223
-AS63410,PrivateSystems Networks,nameserver,209.42.198.128
-AS14061,"DigitalOcean, LLC",nameserver,128.199.51.147
-AS13335,"Cloudflare, Inc.",nameserver,172.64.72.29
-AS46606,Unified Layer,nameserver,162.144.48.11
-AS22612,"Namecheap, Inc.",nameserver,198.54.114.35
-AS63949,Akamai Connected Cloud,nameserver,139.162.81.228
-AS3462,Data Communication Business Group,nameserver,211.22.240.150
-AS32244,"Liquid Web, L.L.C",nameserver,209.188.93.152
-AS20473,"The Constant Company, LLC",nameserver,149.28.182.87
-AS8075,Microsoft Corporation,nameserver,150.171.18.2
-AS40092,HostPapa,nameserver,216.222.201.114
-AS55293,"A2 Hosting, Inc.",nameserver,103.72.76.248
-AS197540,netcup GmbH,nameserver,185.228.139.16
-AS47583,Hostinger Operations UAB,nameserver,194.164.149.20
-AS19318,"Interserver, Inc",nameserver,161.129.65.235
-AS14618,"Amazon.com, Inc.",nameserver,52.70.171.109
-AS398101,"GoDaddy.com, LLC",nameserver,208.109.231.15
-AS21499,Host Europe GmbH,nameserver,92.205.111.212
-AS33182,"HostDime.com, Inc.",nameserver,184.171.244.172
-AS36352,HostPapa,nameserver,104.250.117.3
-AS14061,"DigitalOcean, LLC",portscan,139.59.124.149
-AS396982,Google LLC,portscan,35.203.210.36
-AS8075,Microsoft Corporation,portscan,40.124.117.31
-AS37963,"Hangzhou Alibaba Advertising Co.,Ltd.",portscan,8.146.229.194
-AS213412,ONYPHE SAS,portscan,91.231.89.121
-AS25369,Hydra Communications Ltd,portscan,5.252.83.247
-AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,portscan,118.26.104.19
-AS15169,Google LLC,portscan,35.210.141.19
-AS398324,"Censys, Inc.",portscan,66.132.159.82
-AS45102,"Alibaba (US) Technology Co., Ltd.",portscan,47.83.121.53
-AS63949,Akamai Connected Cloud,portscan,172.236.200.209
-AS24139,Huashu media&Network Limited,portscan,113.215.189.118
-AS132203,"Tencent Building, Kejizhongyi Avenue",portscan,43.159.152.61
-AS16509,"Amazon.com, Inc.",portscan,54.149.204.90
-AS21859,Zenlayer Inc,portscan,185.226.197.8
+AS4750,CS LOXINFO PUBLIC COMPANY LIMITED,ix,27.254.196.0
+AS10217,PT. NTT Indonesia,ix,119.11.193.0
+AS17612,Rinnai Korea,ix,106.48.36.0
+AS29076,Citytelecom LLC,ix,31.28.19.0
+AS141212,MyNet Broadband (Pvt.) Ltd,ix,121.46.67.0
+AS32217,GPIEX INC,ix,142.202.116.0
+AS24095,ePLDT - Vitro Internet Data Center,ix,202.57.116.0
+AS224,Sikt - Kunnskapssektorens Tjenesteleverandor,ix,193.156.90.0
+AS141771,China Telecom,ix,101.251.128.0
+AS31898,Oracle Corporation,mailserver,192.185.148.27
+AS16276,OVH SAS,mailserver,192.99.199.225
+AS12824,home.pl sp. z o.o.,mailserver,188.128.143.124
+AS2514,"NTT PC Communications, Inc.",mailserver,143.125.253.66
+AS46606,Unified Layer,mailserver,116.206.106.99
+AS15967,Nazwa.pl Sp.z.o.o.,mailserver,85.128.247.247
+AS398101,"GoDaddy.com, LLC",mailserver,198.12.231.235
+AS4713,"NTT DOCOMO BUSINESS,Inc.",mailserver,220.99.91.50
+AS51167,Contabo GmbH,mailserver,213.136.74.23
+AS4694,IDC Frontier Inc.,mailserver,164.46.60.203
+AS8560,IONOS SE,mailserver,85.215.55.226
+AS63949,Akamai Connected Cloud,mailserver,212.71.247.167
+AS3320,Deutsche Telekom AG,mailserver,217.91.71.196
+AS16509,"Amazon.com, Inc.",mailserver,54.233.154.48
+AS3462,Data Communication Business Group,mailserver,60.248.21.131
+AS14061,"DigitalOcean, LLC",mailserver,206.189.0.111
+AS32244,"Liquid Web, L.L.C",mailserver,69.16.243.251
+AS7684,SAKURA Internet Inc.,mailserver,153.126.181.175
+AS9371,SAKURA Internet Inc.,mailserver,219.94.207.116
+AS131965,XServer Cloud Inc.,mailserver,162.43.116.96
+AS22611,"InMotion Hosting, Inc.",mailserver,104.247.74.197
+AS54641,"InMotion Hosting, Inc.",mailserver,209.182.204.183
+AS22612,"Namecheap, Inc.",mailserver,67.223.118.30
+AS197540,netcup GmbH,mailserver,185.233.104.184
+AS6724,Strato GmbH,mailserver,85.214.200.128
+AS4713,"NTT DOCOMO BUSINESS,Inc.",mobile,114.149.38.0
+AS7018,"AT&T Enterprises, LLC",mobile,23.123.58.0
+AS6167,Verizon Business,mobile,75.226.219.0
+AS22394,Verizon Business,mobile,174.231.14.0
+AS2516,KDDI CORPORATION,mobile,111.101.6.0
+AS3215,Orange S.A.,mobile,86.250.42.0
+AS36992,ETISALAT MISR,mobile,105.87.142.0
+AS6713,Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,mobile,160.170.40.0
+AS26611,COMUNICACIÓN CELULAR S.A. COMCEL S.A.,mobile,181.242.64.0
+AS37069,The Egyptian Company for Mobile Services (Mobinil),mobile,45.102.125.0
+AS26615,TIM S/A,mobile,179.78.215.0
+AS20057,"AT&T Enterprises, LLC",mobile,166.215.128.0
+AS17676,SoftBank Corp.,mobile,126.253.34.0
+AS15557,Societe Francaise Du Radiotelephone - SFR SA,mobile,37.69.218.0
+AS45609,Bharti Airtel Ltd. AS for GPRS Service,mobile,27.56.248.0
+AS4134,CHINANET BACKBONE,mobile,36.60.135.0
+AS5410,Bouygues Telecom SA,mobile,176.154.141.0
+AS1221,Telstra Limited,mobile,1.141.96.0
+AS12322,Free SAS,mobile,91.175.191.0
+AS30722,Fastweb SpA,mobile,93.145.206.0
+AS197207,Mobile Communication Company of Iran PLC,mobile,5.212.8.0
+AS55836,Reliance Jio Infocomm Limited,mobile,49.33.180.0
+AS2856,British Telecommunications Limited,mobile,31.124.16.0
+AS35819,"Etihad Etisalat, a joint stock company",mobile,109.83.188.0
+AS36935,Vodafone Data,mobile,196.148.40.0
+AS16276,OVH SAS,nameserver,167.114.89.124
+AS31898,Oracle Corporation,nameserver,143.95.163.167
+AS8560,IONOS SE,nameserver,82.223.206.253
+AS16509,"Amazon.com, Inc.",nameserver,35.158.5.252
+AS51167,Contabo GmbH,nameserver,77.237.238.108
+AS63410,PrivateSystems Networks,nameserver,192.196.158.104
+AS14061,"DigitalOcean, LLC",nameserver,146.190.122.171
+AS13335,"Cloudflare, Inc.",nameserver,162.159.33.88
+AS22612,"Namecheap, Inc.",nameserver,198.54.113.109
+AS63949,Akamai Connected Cloud,nameserver,45.79.5.212
+AS46606,Unified Layer,nameserver,70.40.196.183
+AS3462,Data Communication Business Group,nameserver,61.218.79.150
+AS32244,"Liquid Web, L.L.C",nameserver,67.225.128.24
+AS20473,"The Constant Company, LLC",nameserver,65.20.96.32
+AS8075,Microsoft Corporation,nameserver,104.211.51.77
+AS40092,HostPapa,nameserver,45.56.217.250
+AS197540,netcup GmbH,nameserver,46.38.239.131
+AS55293,"A2 Hosting, Inc.",nameserver,69.48.155.57
+AS47583,Hostinger Operations UAB,nameserver,31.220.17.22
+AS14618,"Amazon.com, Inc.",nameserver,52.3.198.155
+AS398101,"GoDaddy.com, LLC",nameserver,104.238.103.193
+AS19318,"Interserver, Inc",nameserver,216.219.81.183
+AS33182,"HostDime.com, Inc.",nameserver,107.161.178.167
+AS21499,Host Europe GmbH,nameserver,92.205.111.40
+AS36352,HostPapa,nameserver,173.254.238.203
+AS14061,"DigitalOcean, LLC",portscan,152.42.175.208
+AS396982,Google LLC,portscan,162.216.150.246
+AS8075,Microsoft Corporation,portscan,40.74.211.249
+AS37963,"Hangzhou Alibaba Advertising Co.,Ltd.",portscan,101.200.124.12
+AS213412,ONYPHE SAS,portscan,195.184.76.221
+AS25369,Hydra Communications Ltd,portscan,5.252.83.209
+AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,portscan,118.26.39.231
+AS15169,Google LLC,portscan,35.210.21.227
+AS398324,"Censys, Inc.",portscan,66.132.172.199
+AS45102,"Alibaba (US) Technology Co., Ltd.",portscan,43.106.92.224
+AS63949,Akamai Connected Cloud,portscan,172.239.9.67
+AS24139,Huashu media&Network Limited,portscan,113.215.189.186
+AS16509,"Amazon.com, Inc.",portscan,46.51.223.165
+AS21859,Zenlayer Inc,portscan,185.226.197.40
+AS132203,"Tencent Building, Kejizhongyi Avenue",portscan,43.157.148.38
+AS211680,"NSEC - Sistemas Informaticos, S.A.",portscan,185.226.198.58
 AS4837,CHINA UNICOM China169 Backbone,portscan,113.57.146.66
-AS14987,Rethem Hosting LLC,portscan,104.152.52.104
-AS211680,"NSEC - Sistemas Informaticos, S.A.",portscan,45.156.129.110
-AS51167,Contabo GmbH,portscan,77.216.178.147
-AS45090,Shenzhen Tencent Computer Systems Company Limited,portscan,42.192.1.27
-AS209630,LLC VASH KREDIT BANK,portscan,151.243.11.39
-AS49581,Ferdinand Zink trading as Tube-Hosting,portscan,5.231.242.9
-AS209334,Modat B.V.,portscan,85.217.140.51
-AS215125,Church of Cyberology,portscan,192.42.116.19
-AS48090,TECHOFF SRV LIMITED,portscan,93.123.109.41
-AS22616,"ZSCALER, INC.",proxy,104.129.196.95
-AS62044,Zscaler Switzerland GmbH,proxy,194.9.110.141
-AS53813,"ZSCALER, INC.",proxy,167.103.137.32
-AS5650,Verizon Business,proxy,192.151.39.64
-AS396178,Google LLC,proxy,136.122.0.0
-AS200373,3xK Tech GmbH,proxy,45.3.49.195
-AS15169,Google LLC,proxy,142.250.88.0
-AS6079,RCN,proxy,199.235.47.77
-AS13335,"Cloudflare, Inc.",proxy,104.17.64.225
-AS174,"Cogent Communications, LLC",proxy,38.175.213.247
-AS209242,"Cloudflare London, LLC",proxy,185.238.228.222
-AS2914,"NTT America, Inc.",proxy,192.220.56.121
-AS45090,Shenzhen Tencent Computer Systems Company Limited,proxy,43.142.110.223
-AS4134,CHINANET BACKBONE,proxy,49.64.86.248
-AS219329,FLASH EDGE INFORMATION TECHNOLOGY LLC,proxy,178.92.30.40
-AS4811,China Telecom (Group),proxy,122.9.70.187
-AS4766,Korea Telecom,proxy,210.99.126.101
-AS137718,"Beijing Volcano Engine Technology Co., Ltd.",proxy,124.174.113.40
-AS45102,"Alibaba (US) Technology Co., Ltd.",proxy,47.242.151.57
-AS16509,"Amazon.com, Inc.",proxy,18.188.231.64
-AS132839,POWER LINE DATACENTER,proxy,160.124.64.8
-AS7029,Windstream Communications LLC,proxy,68.167.16.144
-AS55990,Huawei Cloud Service data center,proxy,115.120.85.144
-AS58519,Cloud Computing Corporation,proxy,182.44.14.186
-AS26383,Baxet Group Inc.,proxy,195.133.83.157
-AS36692,"Cisco OpenDNS, LLC",relay,155.190.160.0
-AS13335,"Cloudflare, Inc.",relay,104.28.204.1
-AS36183,"Akamai Technologies, Inc.",relay,172.225.34.64
-AS15169,Google LLC,relay,162.120.248.128
-AS16509,"Amazon.com, Inc.",relay,163.129.128.0
-AS54113,"Fastly, Inc.",relay,140.248.43.192
-AS20940,Akamai International B.V.,relay,172.226.211.128
-AS2900,Arizona Tri University Network,relay,206.206.223.4
-AS3356,"Level 3 Parent, LLC",relay,8.25.98.0
-AS19994,Rackspace Hosting,relay,108.171.160.0
-AS25605,"Cisco OpenDNS, LLC",relay,155.190.249.0
+AS209334,Modat B.V.,portscan,85.217.149.5
+AS14987,Rethem Hosting LLC,portscan,104.152.52.61
+AS51167,Contabo GmbH,portscan,37.60.249.155
+AS45090,Shenzhen Tencent Computer Systems Company Limited,portscan,118.25.106.247
+AS209630,LLC VASH KREDIT BANK,portscan,151.243.11.207
+AS49581,Ferdinand Zink trading as Tube-Hosting,portscan,5.231.242.137
+AS48090,TECHOFF SRV LIMITED,portscan,195.178.110.35
+AS215125,Church of Cyberology,portscan,192.42.116.12
+AS22616,"ZSCALER, INC.",proxy,165.225.220.118
+AS62044,Zscaler Switzerland GmbH,proxy,87.58.72.134
+AS53813,"ZSCALER, INC.",proxy,167.103.18.135
+AS5650,Verizon Business,proxy,23.231.27.144
+AS396178,Google LLC,proxy,136.121.24.0
+AS200373,3xK Tech GmbH,proxy,209.50.167.90
+AS15169,Google LLC,proxy,142.250.32.0
+AS6079,RCN,proxy,71.19.131.46
+AS174,"Cogent Communications, LLC",proxy,212.189.35.33
+AS13335,"Cloudflare, Inc.",proxy,104.21.97.120
+AS2914,"NTT America, Inc.",proxy,192.217.2.4
+AS209242,"Cloudflare London, LLC",proxy,170.114.46.230
+AS45090,Shenzhen Tencent Computer Systems Company Limited,proxy,1.15.51.191
+AS219329,FLASH EDGE INFORMATION TECHNOLOGY LLC,proxy,178.92.227.252
+AS4134,CHINANET BACKBONE,proxy,183.130.246.66
+AS4766,Korea Telecom,proxy,121.179.179.76
+AS4811,China Telecom (Group),proxy,101.89.136.57
+AS45102,"Alibaba (US) Technology Co., Ltd.",proxy,8.211.199.59
+AS137718,"Beijing Volcano Engine Technology Co., Ltd.",proxy,124.174.95.150
+AS16509,"Amazon.com, Inc.",proxy,18.141.235.215
+AS132839,POWER LINE DATACENTER,proxy,192.151.226.34
+AS12083,WideOpenWest Finance LLC,proxy,68.167.16.16
+AS63949,Akamai Connected Cloud,proxy,198.58.111.116
+AS58519,Cloud Computing Corporation,proxy,36.111.185.18
+AS26383,Baxet Group Inc.,proxy,132.243.246.219
+AS36692,"Cisco OpenDNS, LLC",relay,155.190.191.0
+AS13335,"Cloudflare, Inc.",relay,104.30.184.40
+AS36183,"Akamai Technologies, Inc.",relay,172.226.50.24
+AS15169,Google LLC,relay,162.120.245.128
+AS16509,"Amazon.com, Inc.",relay,151.186.160.0
+AS54113,"Fastly, Inc.",relay,146.75.212.0
+AS394192,"Fastly, Inc.",relay,87.81.243.244
+AS20940,Akamai International B.V.,relay,172.225.110.0
+AS2900,Arizona Tri University Network,relay,206.206.222.254
 AS395747,"Cloudflare, Inc.",relay,8.14.199.0
-AS13631,CITADEL ENTERPRISE AMERICAS LLC,relay,46.255.29.121
-AS154149,INTELLISCHOOL PTY LTD,relay,163.52.19.2
-AS21787,CERIDIAN,relay,170.153.4.4
-AS401164,Elizabeth Board of Education,relay,66.45.116.4
-AS394276,"TurnAround Factor, Inc.",relay,208.94.208.4
-AS152628,DBS Bank (Taiwan) Ltd,relay,165.99.168.1
+AS19994,Rackspace Hosting,relay,108.171.160.0
+AS3356,"Level 3 Parent, LLC",relay,8.25.98.0
+AS13631,CITADEL ENTERPRISE AMERICAS LLC,relay,46.255.29.131
+AS154149,INTELLISCHOOL PTY LTD,relay,163.52.19.32
+AS21787,CERIDIAN,relay,170.153.4.8
+AS401164,Elizabeth Board of Education,relay,66.45.116.16
+AS394276,"TurnAround Factor, Inc.",relay,208.94.208.1
 AS402940,Interfere,relay,76.164.207.2
+AS152628,DBS Bank (Taiwan) Ltd,relay,165.99.168.2
 AS9327,Joseph Abley,relay,199.212.93.2
-AS17557,Pakistan Telecommunication Company Limited,resolver,39.44.16.145
-AS21342,Akamai International B.V.,resolver,173.223.99.163
-AS7922,"Comcast Cable Communications, LLC",resolver,50.217.150.205
-AS13335,"Cloudflare, Inc.",resolver,172.64.36.230
-AS58495,PT Parsaoran Global Datatrans,resolver,157.10.8.186
-AS139009,Windstream Communication Limited,resolver,103.153.66.245
-AS274035,ARCOFIBER CONEXIONES SRL (RODRITEL),resolver,72.1.184.225
-AS394720,Alamo Community College District,resolver,199.46.0.82
-AS269978,IPARED S.A.S.,resolver,189.45.176.147
-AS34939,"NextDNS, Inc.",resolver,45.90.28.174
-AS134651,PT Yetoya Solusi Indonesia,resolver,38.253.251.231
-AS205157,Daniel Cid,resolver,185.228.169.233
-AS16276,OVH SAS,resolver,66.70.215.230
-AS31898,Oracle Corporation,resolver,145.241.191.46
-AS4766,Korea Telecom,resolver,220.85.141.45
-AS135341,Orange Communication,resolver,103.151.75.89
-AS9825,Sustainable Development Networking Program,resolver,103.202.222.17
-AS18403,FPT Telecom Company,resolver,118.68.221.167
-AS48511,Sector Telecom Ltd.,resolver,146.120.222.131
-AS16509,"Amazon.com, Inc.",resolver,43.212.88.2
-AS212772,AdGuard Software Limited,resolver,176.103.128.29
-AS273843,"INVERSIONES ABDO 77, C.A.",resolver,38.92.20.185
-AS7552,Viettel Group,resolver,116.101.9.136
-AS138505,DNSBD,resolver,163.223.21.232
-AS273904,"AM. CONNECTIONS, C.A.",resolver,38.92.19.212
-AS7922,"Comcast Cable Communications, LLC",router,98.253.170.22
-AS7018,"AT&T Enterprises, LLC",router,12.88.128.158
-AS4134,CHINANET BACKBONE,router,222.83.38.6
-AS20115,Charter Communications LLC,router,96.37.149.34
-AS3269,Telecom Italia S.p.A.,router,151.99.89.225
-AS7713,PT Telekomunikasi Indonesia,router,36.64.68.218
-AS9498,BHARTI Airtel Ltd.,router,182.95.56.42
-AS4766,Korea Telecom,router,14.59.59.14
-AS4837,CHINA UNICOM China169 Backbone,router,60.6.46.182
-AS10796,Charter Communications LLC,router,70.92.116.72
-AS5617,Orange Polska Spolka Akcyjna,router,83.16.159.141
-AS11427,Charter Communications LLC,router,70.122.3.211
-AS6128,Cablevision Systems Corp.,router,68.195.96.233
-AS3356,"Level 3 Parent, LLC",router,4.69.230.226
-AS4812,China Telecom (Group),router,58.40.136.101
-AS20001,Charter Communications LLC,router,76.174.64.114
-AS2856,British Telecommunications Limited,router,31.55.115.203
-AS13335,"Cloudflare, Inc.",router,172.71.189.39
-AS33363,Charter Communications LLC,router,71.44.60.117
-AS8447,A1 Telekom Austria AG,router,88.117.232.121
-AS4230,CLARO S.A.,router,201.30.69.73
-AS3303,Swisscom (Switzerland) Ltd,router,46.14.24.181
-AS9808,"China Mobile Communications Group Co., Ltd.",router,36.180.34.1
-AS10429,TELEFÔNICA BRASIL S.A,router,186.239.132.49
-AS11426,Charter Communications LLC,router,66.57.164.18
-AS14593,Space Exploration Technologies Corporation,satellite,179.64.191.0
-AS801,Amazon Technologies Inc.,satellite,35.109.96.0
-AS7155,"ViaSat,Inc.",satellite,213.209.178.231
-AS29286,SKYLOGIC S.P.A.,satellite,37.72.213.0
-AS24033,Australian Private Networks Pty Ltd,satellite,116.250.166.0
-AS12684,SES ASTRA S.A.,satellite,212.165.226.0
-AS7477,SkyMesh Pty Ltd,satellite,118.67.23.0
-AS5377,Marlink AS,satellite,193.220.98.0
-AS45700,PT Starlink Services Indonesia,satellite,202.125.100.0
-AS25222,Inmarsat Solutions B.V.,satellite,212.165.92.0
-AS22351,INTELSAT GLOBAL SERVICE CORPORATION,satellite,83.170.161.46
-AS6621,"Hughes Network Systems, LLC",satellite,72.170.233.0
-AS265705,HUGHES DE COLOMBIA S.A.S.,satellite,190.1.76.0
-AS43905,SPACE NORWAY SATCOM AS,satellite,213.234.80.0
-AS328306,Avanti Communications South Africa (Pty) Ltd,satellite,102.140.61.0
-AS29259,IABG Teleport GmbH,satellite,84.11.49.0
-AS41697,Hellas Sat Consortium Ltd,satellite,85.132.250.0
-AS27855,AXESAT S.A,satellite,190.103.112.0
-AS29304,JSC SATIS-TL-94,satellite,82.112.25.0
-AS8920,JSC RTComm.RU,satellite,212.16.222.0
-AS205020,DataGrid Network GmbH,satellite,85.31.90.0
-AS41810,Electronic Resources Company Ltd,satellite,82.167.190.0
-AS40311,"ViaSat,Inc.",satellite,45.232.114.31
-AS135409,Kacific Broadband Satellites Pte Ltd,satellite,14.137.35.0
+AS17557,Pakistan Telecommunication Company Limited,resolver,39.35.164.121
+AS21342,Akamai International B.V.,resolver,23.59.248.27
+AS139009,Windstream Communication Limited,resolver,103.143.139.94
+AS13335,"Cloudflare, Inc.",resolver,162.159.56.18
+AS58495,PT Parsaoran Global Datatrans,resolver,157.10.109.97
+AS7922,"Comcast Cable Communications, LLC",resolver,50.234.73.226
+AS269978,IPARED S.A.S.,resolver,189.45.178.242
+AS34939,"NextDNS, Inc.",resolver,45.90.30.70
+AS394720,Alamo Community College District,resolver,199.46.4.54
+AS274035,ARCOFIBER CONEXIONES SRL (RODRITEL),resolver,82.111.79.132
+AS134651,PT Yetoya Solusi Indonesia,resolver,103.208.205.132
+AS205157,Daniel Cid,resolver,185.228.168.53
+AS16276,OVH SAS,resolver,37.59.162.196
+AS31898,Oracle Corporation,resolver,129.151.168.6
+AS4766,Korea Telecom,resolver,175.194.206.154
+AS135341,Orange Communication,resolver,103.127.3.59
+AS9825,Sustainable Development Networking Program,resolver,202.59.209.133
+AS48511,Sector Telecom Ltd.,resolver,95.46.196.72
+AS18403,FPT Telecom Company,resolver,1.52.204.111
+AS273843,"INVERSIONES ABDO 77, C.A.",resolver,38.92.20.55
+AS273904,"AM. CONNECTIONS, C.A.",resolver,38.92.16.84
+AS16509,"Amazon.com, Inc.",resolver,18.217.218.139
+AS138505,DNSBD,resolver,180.131.132.144
+AS212772,AdGuard Software Limited,resolver,46.243.231.1
+AS7552,Viettel Group,resolver,171.227.37.101
+AS7922,"Comcast Cable Communications, LLC",router,73.194.7.72
+AS7018,"AT&T Enterprises, LLC",router,12.91.184.246
+AS4134,CHINANET BACKBONE,router,49.83.223.50
+AS20115,Charter Communications LLC,router,66.168.115.181
+AS3269,Telecom Italia S.p.A.,router,88.36.213.243
+AS7713,PT Telekomunikasi Indonesia,router,36.93.71.193
+AS9498,BHARTI Airtel Ltd.,router,125.23.49.117
+AS4766,Korea Telecom,router,124.198.96.9
+AS4837,CHINA UNICOM China169 Backbone,router,221.195.254.246
+AS10796,Charter Communications LLC,router,74.128.70.157
+AS5617,Orange Polska Spolka Akcyjna,router,46.170.59.189
+AS11427,Charter Communications LLC,router,70.117.3.233
+AS6128,Cablevision Systems Corp.,router,69.116.237.252
+AS3356,"Level 3 Parent, LLC",router,4.19.57.250
+AS4812,China Telecom (Group),router,222.72.88.17
+AS20001,Charter Communications LLC,router,24.165.54.201
+AS2856,British Telecommunications Limited,router,31.119.66.77
+AS13335,"Cloudflare, Inc.",router,104.22.48.84
+AS33363,Charter Communications LLC,router,108.191.143.235
+AS8447,A1 Telekom Austria AG,router,80.122.241.125
+AS4230,CLARO S.A.,router,200.182.59.238
+AS3303,Swisscom (Switzerland) Ltd,router,46.14.247.77
+AS9808,"China Mobile Communications Group Co., Ltd.",router,112.46.132.33
+AS10429,TELEFÔNICA BRASIL S.A,router,189.20.53.97
+AS11426,Charter Communications LLC,router,76.182.79.145
+AS14593,Space Exploration Technologies Corporation,satellite,143.105.141.0
+AS801,Amazon Technologies Inc.,satellite,35.102.0.0
+AS7155,"ViaSat,Inc.",satellite,45.167.201.201
+AS29286,SKYLOGIC S.P.A.,satellite,37.72.202.0
+AS24033,Australian Private Networks Pty Ltd,satellite,116.251.22.0
+AS12684,SES ASTRA S.A.,satellite,200.89.21.0
+AS7477,SkyMesh Pty Ltd,satellite,118.67.38.0
+AS5377,Marlink AS,satellite,193.220.106.0
+AS45700,PT Starlink Services Indonesia,satellite,27.131.249.0
+AS25222,Inmarsat Solutions B.V.,satellite,185.151.233.0
+AS22351,INTELSAT GLOBAL SERVICE CORPORATION,satellite,83.170.171.106
+AS6621,"Hughes Network Systems, LLC",satellite,72.170.234.0
+AS265705,HUGHES DE COLOMBIA S.A.S.,satellite,190.1.81.0
+AS43905,SPACE NORWAY SATCOM AS,satellite,213.234.99.0
+AS328306,Avanti Communications South Africa (Pty) Ltd,satellite,102.140.19.0
+AS29259,IABG Teleport GmbH,satellite,84.11.88.0
+AS41697,Hellas Sat Consortium Ltd,satellite,80.85.20.0
+AS27855,AXESAT S.A,satellite,190.7.68.0
+AS29304,JSC SATIS-TL-94,satellite,82.112.15.0
+AS8920,JSC RTComm.RU,satellite,82.194.178.0
+AS205020,DataGrid Network GmbH,satellite,85.31.74.0
+AS41810,Electronic Resources Company Ltd,satellite,82.167.191.0
+AS40311,"ViaSat,Inc.",satellite,45.232.114.70
+AS135409,Kacific Broadband Satellites Pte Ltd,satellite,182.54.145.0
 AS328788,Q-Kon PTY LTD,satellite,196.45.234.0
-AS396982,Google LLC,ssh,172.253.22.179
-AS16509,"Amazon.com, Inc.",ssh,3.133.196.237
-AS14061,"DigitalOcean, LLC",ssh,159.89.85.53
-AS37963,"Hangzhou Alibaba Advertising Co.,Ltd.",ssh,123.56.25.179
-AS31898,Oracle Corporation,ssh,50.6.171.99
-AS45090,Shenzhen Tencent Computer Systems Company Limited,ssh,124.223.156.76
-AS16276,OVH SAS,ssh,91.134.61.135
-AS14618,"Amazon.com, Inc.",ssh,44.200.126.64
-AS45102,"Alibaba (US) Technology Co., Ltd.",ssh,47.90.153.149
-AS20473,"The Constant Company, LLC",ssh,155.138.210.81
-AS132203,"Tencent Building, Kejizhongyi Avenue",ssh,43.161.234.126
-AS51167,Contabo GmbH,ssh,185.188.74.32
-AS8560,IONOS SE,ssh,85.215.67.92
-AS63949,Akamai Connected Cloud,ssh,104.105.20.140
-AS8075,Microsoft Corporation,ssh,20.233.201.119
-AS36352,HostPapa,ssh,216.144.226.183
-AS87,Indiana University,ssh,149.165.8.162
-AS2914,"NTT America, Inc.",ssh,204.141.121.63
-AS4134,CHINANET BACKBONE,ssh,182.37.150.198
-AS197540,netcup GmbH,ssh,159.195.136.142
-AS398101,"GoDaddy.com, LLC",ssh,216.70.112.176
-AS9123,"JSC ""TIMEWEB""",ssh,72.56.3.205
-AS55990,Huawei Cloud Service data center,ssh,1.95.151.64
-AS47583,Hostinger Operations UAB,ssh,189.31.38.83
-AS9488,Seoul National University,ssh,147.47.8.194
-AS60729,Stiftung Erneuerbare Freiheit,tor,185.220.101.140
-AS401401,Unredacted Inc,tor,23.191.200.32
-AS62744,Quintex Alliance Consulting,tor,204.8.96.144
-AS396507,Emerald Onion,tor,23.129.64.192
-AS215125,Church of Cyberology,tor,192.42.116.44
-AS36352,HostPapa,tor,192.255.201.6
-AS53667,FranTech Solutions,tor,198.98.50.199
-AS21859,Zenlayer Inc,tor,156.229.120.158
-AS27284,Fourplex Telecom LLC,tor,147.90.234.88
-AS61125,SABOTAGE LLC,tor,45.66.35.40
-AS211619,MAXKO d.o.o.,tor,150.40.125.105
-AS197540,netcup GmbH,tor,62.83.136.213
-AS200651,FlokiNET ehf,tor,185.165.171.84
-AS60404,Liteserver,tor,5.255.127.222
-AS211507,Julian Achter,tor,185.132.53.46
-AS198093,Foreningen for digitala fri- och rattigheter,tor,171.25.193.36
-AS16276,OVH SAS,tor,139.99.172.11
-AS400226,StormyCloud Inc,tor,23.128.248.160
+AS396982,Google LLC,ssh,34.143.31.135
+AS16509,"Amazon.com, Inc.",ssh,13.39.235.68
+AS14061,"DigitalOcean, LLC",ssh,167.71.132.228
+AS37963,"Hangzhou Alibaba Advertising Co.,Ltd.",ssh,139.224.223.163
+AS31898,Oracle Corporation,ssh,170.9.55.173
+AS16276,OVH SAS,ssh,167.114.169.148
+AS45090,Shenzhen Tencent Computer Systems Company Limited,ssh,175.24.181.84
+AS14618,"Amazon.com, Inc.",ssh,34.206.18.106
+AS45102,"Alibaba (US) Technology Co., Ltd.",ssh,47.76.178.238
+AS20473,"The Constant Company, LLC",ssh,158.247.210.241
+AS132203,"Tencent Building, Kejizhongyi Avenue",ssh,43.162.106.8
+AS51167,Contabo GmbH,ssh,164.68.109.155
+AS8560,IONOS SE,ssh,212.227.210.112
+AS63949,Akamai Connected Cloud,ssh,172.239.120.249
+AS8075,Microsoft Corporation,ssh,52.190.10.248
+AS36352,HostPapa,ssh,23.95.236.122
+AS87,Indiana University,ssh,149.163.26.138
+AS2914,"NTT America, Inc.",ssh,204.1.124.31
+AS4134,CHINANET BACKBONE,ssh,49.73.123.26
+AS197540,netcup GmbH,ssh,152.53.151.1
+AS398101,"GoDaddy.com, LLC",ssh,192.169.145.33
+AS9123,"JSC ""TIMEWEB""",ssh,94.228.116.218
+AS9488,Seoul National University,ssh,147.47.88.196
+AS55990,Huawei Cloud Service data center,ssh,139.9.191.103
+AS35819,"Etihad Etisalat, a joint stock company",ssh,46.153.233.54
+AS18978,Enzu Inc,tor,107.163.200.167
+AS60729,Stiftung Erneuerbare Freiheit,tor,185.220.101.160
+AS401401,Unredacted Inc,tor,23.191.200.112
+AS62744,Quintex Alliance Consulting,tor,204.8.96.100
+AS396507,Emerald Onion,tor,23.129.64.136
+AS215125,Church of Cyberology,tor,192.42.116.48
+AS36352,HostPapa,tor,96.44.167.216
+AS401332,Triplebit,tor,103.17.154.209
+AS53667,FranTech Solutions,tor,205.185.121.164
+AS21859,Zenlayer Inc,tor,156.229.120.26
+AS27284,Fourplex Telecom LLC,tor,147.90.235.154
+AS61125,SABOTAGE LLC,tor,45.66.35.24
+AS200651,FlokiNET ehf,tor,37.228.129.168
+AS211619,MAXKO d.o.o.,tor,150.40.126.134
+AS197540,netcup GmbH,tor,188.68.41.191
+AS60404,Liteserver,tor,5.255.110.120
+AS211507,Julian Achter,tor,45.141.119.233
+AS198093,Foreningen for digitala fri- och rattigheter,tor,171.25.193.77
+AS16276,OVH SAS,tor,51.91.18.151
+AS400226,StormyCloud Inc,tor,23.128.248.176
 AS205100,F3 Netze e.V.,tor,185.220.100.240
 AS208323,Foundation for Applied Privacy,tor,109.70.100.2
-AS63949,Akamai Connected Cloud,tor,162.216.18.62
-AS51852,Private Layer INC,tor,179.43.128.16
-AS58087,Florian Kolb,tor,37.114.50.142
-AS210731,Forening for DotSrc,tor,185.129.61.8
-AS56655,Gigahost AS,tor,185.243.218.232
-AS3320,Deutsche Telekom AG,vpn,84.163.168.188
-AS4837,CHINA UNICOM China169 Backbone,vpn,171.120.29.187
-AS16509,"Amazon.com, Inc.",vpn,13.200.157.212
-AS4134,CHINANET BACKBONE,vpn,171.212.130.213
-AS6805,Telefonica Germany GmbH & Co.OHG,vpn,2.243.214.218
-AS3462,Data Communication Business Group,vpn,111.252.100.151
-AS14618,"Amazon.com, Inc.",vpn,52.201.153.159
-AS3209,Vodafone GmbH,vpn,88.65.246.8
-AS14061,"DigitalOcean, LLC",vpn,68.183.1.24
-AS8881,1&1 Versatel GmbH,vpn,46.142.54.220
-AS9145,EWE TEL GmbH,vpn,31.150.160.96
-AS2514,"NTT PC Communications, Inc.",vpn,128.28.87.159
-AS2527,Sony Network Communications Inc.,vpn,218.110.251.191
-AS7922,"Comcast Cable Communications, LLC",vpn,24.0.74.243
-AS12389,PJSC Rostelecom,vpn,77.106.9.128
-AS212238,Datacamp Limited,vpn,146.103.53.175
-AS4713,"NTT DOCOMO BUSINESS,Inc.",vpn,114.191.160.6
-AS4766,Korea Telecom,vpn,14.54.160.127
-AS63949,Akamai Connected Cloud,vpn,172.232.140.246
-AS17676,SoftBank Corp.,vpn,126.6.47.232
-AS2518,BIGLOBE Inc.,vpn,122.132.210.135
-AS4685,Asahi Net,vpn,219.121.2.209
-AS3269,Telecom Italia S.p.A.,vpn,87.18.62.53
-AS9009,M247 Europe SRL,vpn,146.70.198.224
-AS2519,ARTERIA Networks Corporation,vpn,222.228.86.180
-AS16509,"Amazon.com, Inc.",webserver,18.164.112.219
-AS16625,"Akamai Technologies, Inc.",webserver,23.204.201.134
-AS14618,"Amazon.com, Inc.",webserver,13.223.93.21
-AS396982,Google LLC,webserver,8.233.134.239
-AS8075,Microsoft Corporation,webserver,135.13.54.0
-AS37963,"Hangzhou Alibaba Advertising Co.,Ltd.",webserver,120.55.61.43
-AS14061,"DigitalOcean, LLC",webserver,164.90.181.69
-AS16276,OVH SAS,webserver,92.222.83.88
-AS47583,Hostinger Operations UAB,webserver,194.163.46.126
-AS31898,Oracle Corporation,webserver,144.22.50.147
-AS45090,Shenzhen Tencent Computer Systems Company Limited,webserver,192.144.155.200
-AS13335,"Cloudflare, Inc.",webserver,104.17.250.179
-AS4766,Korea Telecom,webserver,125.128.121.15
-AS45102,"Alibaba (US) Technology Co., Ltd.",webserver,47.237.28.113
-AS668,United States Department of Defense (DoD),webserver,128.132.228.216
-AS24940,Hetzner Online GmbH,webserver,178.105.70.135
-AS132839,POWER LINE DATACENTER,webserver,186.240.108.147
-AS3462,Data Communication Business Group,webserver,61.218.13.166
-AS3320,Deutsche Telekom AG,webserver,93.213.184.184
-AS20473,"The Constant Company, LLC",webserver,45.76.95.68
-AS174,"Cogent Communications, LLC",webserver,38.94.59.48
-AS20940,Akamai International B.V.,webserver,184.31.1.216
-AS8560,IONOS SE,webserver,88.208.216.2
-AS51167,Contabo GmbH,webserver,5.189.172.122
-AS36352,HostPapa,webserver,192.129.149.99
+AS63949,Akamai Connected Cloud,tor,172.234.92.148
+AS51852,Private Layer INC,tor,179.43.182.232
+AS56655,Gigahost AS,tor,185.243.218.231
+AS3320,Deutsche Telekom AG,vpn,91.13.36.219
+AS4837,CHINA UNICOM China169 Backbone,vpn,211.93.179.143
+AS16509,"Amazon.com, Inc.",vpn,52.194.42.6
+AS4134,CHINANET BACKBONE,vpn,59.62.127.53
+AS6805,Telefonica Germany GmbH & Co.OHG,vpn,77.179.170.143
+AS3462,Data Communication Business Group,vpn,122.116.184.176
+AS14618,"Amazon.com, Inc.",vpn,54.84.86.135
+AS3209,Vodafone GmbH,vpn,178.201.20.246
+AS14061,"DigitalOcean, LLC",vpn,167.71.42.176
+AS8881,1&1 Versatel GmbH,vpn,89.245.229.144
+AS9145,EWE TEL GmbH,vpn,91.248.247.160
+AS2514,"NTT PC Communications, Inc.",vpn,61.197.103.68
+AS2527,Sony Network Communications Inc.,vpn,120.74.113.4
+AS7922,"Comcast Cable Communications, LLC",vpn,76.141.5.48
+AS12389,PJSC Rostelecom,vpn,77.40.52.142
+AS212238,Datacamp Limited,vpn,187.15.87.8
+AS4713,"NTT DOCOMO BUSINESS,Inc.",vpn,153.232.70.19
+AS4766,Korea Telecom,vpn,121.148.131.217
+AS17676,SoftBank Corp.,vpn,126.75.173.163
+AS63949,Akamai Connected Cloud,vpn,172.235.251.255
+AS2518,BIGLOBE Inc.,vpn,133.209.199.112
+AS4685,Asahi Net,vpn,183.76.11.136
+AS9009,M247 Europe SRL,vpn,206.123.152.204
+AS3269,Telecom Italia S.p.A.,vpn,79.28.228.18
+AS2519,ARTERIA Networks Corporation,vpn,122.222.242.107
+AS16509,"Amazon.com, Inc.",webserver,177.71.255.28
+AS16625,"Akamai Technologies, Inc.",webserver,23.198.206.215
+AS14618,"Amazon.com, Inc.",webserver,98.85.45.70
+AS396982,Google LLC,webserver,34.71.232.239
+AS8075,Microsoft Corporation,webserver,20.254.108.45
+AS37963,"Hangzhou Alibaba Advertising Co.,Ltd.",webserver,47.110.229.182
+AS14061,"DigitalOcean, LLC",webserver,134.209.241.37
+AS16276,OVH SAS,webserver,148.113.195.124
+AS47583,Hostinger Operations UAB,webserver,31.97.113.112
+AS31898,Oracle Corporation,webserver,143.47.108.3
+AS13335,"Cloudflare, Inc.",webserver,104.21.93.65
+AS45090,Shenzhen Tencent Computer Systems Company Limited,webserver,111.230.252.112
+AS4766,Korea Telecom,webserver,218.153.6.86
+AS45102,"Alibaba (US) Technology Co., Ltd.",webserver,47.89.38.57
+AS24940,Hetzner Online GmbH,webserver,49.12.102.224
+AS132839,POWER LINE DATACENTER,webserver,154.201.150.210
+AS3462,Data Communication Business Group,webserver,210.65.204.180
+AS3320,Deutsche Telekom AG,webserver,62.159.253.39
+AS20473,"The Constant Company, LLC",webserver,150.241.219.233
+AS174,"Cogent Communications, LLC",webserver,38.238.16.15
+AS51167,Contabo GmbH,webserver,173.249.6.184
+AS8560,IONOS SE,webserver,212.132.83.211
+AS668,United States Department of Defense (DoD),webserver,128.160.10.39
+AS20940,Akamai International B.V.,webserver,23.213.206.109
+AS36352,HostPapa,webserver,107.174.11.45
